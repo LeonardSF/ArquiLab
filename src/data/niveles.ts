@@ -1,0 +1,40 @@
+import { Level } from '../tipos';
+
+export const LEVELS: Level[] = [
+  {
+    id: 'level-1',
+    number: 1,
+    title: 'Construye la fórmula',
+    difficulty: 'Fundamentos',
+    description: 'Aprende qué representa cada variable antes de operar. Construye la ecuación de rendimiento de la CPU colocando los términos y operadores en el lugar correcto.',
+    shortDescription: 'Construcción y análisis de la ecuación fundamental de Tiempo de CPU.',
+    requiredScore: 70,
+    badgeIcon: 'Cpu',
+    themeColor: '#2563EB',
+    topics: ['Ecuación de Tiempo de CPU', 'Número de Instrucciones (NI)', 'Ciclos promedio por Instrucción (CPI)', 'Período del ciclo de reloj (τ)'],
+  },
+  {
+    id: 'level-2',
+    number: 2,
+    title: 'Resuelve el proceso',
+    difficulty: 'Intermedio',
+    description: 'Calcula el rendimiento y aceleración (Speedup) ordenando secuencialmente el procedimiento matemático correcto para un procesador segmentado con penalizaciones (stalls).',
+    shortDescription: 'Secuenciación lógica y cálculo del Speedup en pipelines con riesgos.',
+    requiredScore: 70,
+    badgeIcon: 'Layers',
+    themeColor: '#3B82F6',
+    topics: ['Tiempo en Monociclo vs Segmentado', 'Llenado de cauce (latencia)', 'Penalizaciones por riesgos (stalls)', 'Cálculo de Speedup'],
+  },
+  {
+    id: 'level-3',
+    number: 3,
+    title: 'Simula y toma decisiones',
+    difficulty: 'Avanzado',
+    description: 'Modifica la microarquitectura del chip, predice el Speedup de un programa real y decide qué unidades funcionales o caché optimizar para evitar cuellos de botella.',
+    shortDescription: 'Ajuste de parámetros de hardware, predicción y mitigación de cuellos de botella.',
+    requiredScore: 70,
+    badgeIcon: 'Zap',
+    themeColor: '#1D4ED8',
+    topics: ['Unidades de ejecución paralelas (ALU/FPU/LDST)', 'Tasa de aciertos de Caché L1', 'Saturación por Ley de Amdahl', 'Toma de decisiones de diseño'],
+  },
+];
